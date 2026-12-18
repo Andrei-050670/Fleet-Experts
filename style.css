@@ -108,7 +108,7 @@ a {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    height: 82px;
+    height: 70px;
 }
 
 .nav-menu {
@@ -131,7 +131,7 @@ a {
 
 /* HERO SECTION */
 .hero {
-    padding: 52px 0;
+    padding: 22px 0;
     border-bottom: 1px solid var(--border-thin);
     background: linear-gradient(180deg, #122332 0%, #0f1c28 100%);
 }
@@ -176,7 +176,7 @@ a {
 }
 
 .hero-image-wrapper {
-    height: 420px;
+    height: 375px;
     width: 100%;
     overflow: hidden;
     border-radius: 12px;
@@ -197,8 +197,8 @@ a {
 .workspace-nav-bar {
     background-color: var(--bg-dock);
     border-bottom: 2px solid rgba(0, 180, 216, 0.38);
-    padding: 18px 0;
-    scroll-margin-top: 84px;
+    padding: 12px 0;
+    scroll-margin-top: 72px;
 }
 
 .workspace-tabs {
