@@ -8,7 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./style.css?v=3">
+    <link rel="stylesheet" href="./style.css?v=4">
 </head>
 <body>
     <!-- HEADER -->
@@ -23,13 +23,13 @@
             </a>
             <nav class="nav-menu">
                 <a href="#estimator" class="nav-link">Calculators</a>
-                <a href="#fleetguard" class="nav-link nav-link-gold">FleetGuard AI</a>
+                <a href="#fleetguard" class="nav-link">FleetGuard AI</a>
                 <a href="#technologies" class="nav-link">Retrofits</a>
                 <a href="#services" class="nav-link">Inspections &amp; Services</a>
                 <a href="#about" class="nav-link">Expert</a>
                 <a href="#library" class="nav-link">Library</a>
                 <a href="#partners" class="nav-link">Partners</a>
-                <button onclick="openAuditModal()" class="btn btn-primary">Request Audit</button>
+                <button type="button" onclick="openAuditModal()" class="btn">Request Audit</button>
             </nav>
         </div>
     </header>
@@ -44,13 +44,13 @@
                     IMO CII/EEXI &amp; EU ETS Compliance, 48-Hour Digital X-Ray Pre-Purchase Audits, Dry-Dock Supervision, and Read-Only Machinery Risk Diagnostics.
                 </p>
                 <div class="hero-actions">
-                    <a href="#estimator" class="btn btn-primary">Calculate ROI &amp; CII</a>
-                    <a href="#fleetguard" class="btn btn-gold">FleetGuard Edge &amp; X-Ray</a>
-                    <a href="#about" class="btn btn-secondary">About Expert</a>
+                    <a href="#estimator" class="btn">Calculate ROI &amp; CII</a>
+                    <a href="#fleetguard" class="btn">FleetGuard Edge &amp; X-Ray</a>
+                    <a href="#about" class="btn">About Expert</a>
                 </div>
             </div>
-            <div class="hero-image-wrapper" style="overflow: hidden; border-radius: 12px; border: 1px solid rgba(197, 160, 89, 0.3);">
-               <img src="inessa-5-bg.png" alt="Vessel Decarbonization & Intelligence concept" class="hero-img" style="width: 100%; height: 100%; object-fit: cover; transform: scale(1.25); transform-origin: center;">
+            <div class="hero-image-wrapper">
+               <img src="inessa-5-bg.png" alt="Vessel Decarbonization &amp; Intelligence concept" class="hero-img">
             </div>
         </div>
     </section>
@@ -127,7 +127,7 @@
                                 </label>
                             </div>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">Generate Preliminary Assessment</button>
+                        <button type="submit" class="btn btn-block">Generate Preliminary Assessment</button>
                     </form>
                     <div id="calc-result" class="calc-result hidden">
                         <h3>Preliminary Project Summary</h3>
@@ -147,13 +147,13 @@
                         </div>
                         <div class="result-actions">
                             <p>Request a tailored engineering study with exact CAPEX, OPEX and Class Approval roadmap:</p>
-                            <button onclick="openAuditModal()" class="btn btn-secondary">Request Detailed Engineering Audit</button>
+                            <button type="button" onclick="openAuditModal()" class="btn">Request Detailed Engineering Audit</button>
                         </div>
                     </div>
                 </div>
 
                 <!-- TAB 2: MACHINERY RISK & DIGITAL X-RAY ROI -->
-                <div id="panel-risk" class="estimator-panel hidden">
+                <div id="panel-risk" class="estimator-panel hidden" style="display:none;">
                     <form id="risk-form" onsubmit="event.preventDefault(); calculateRiskROI();">
                         <div class="form-grid">
                             <div class="form-group">
@@ -184,14 +184,14 @@
                                 </select>
                             </div>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-block">Calculate Casualty Exposure &amp; ROI</button>
+                        <button type="submit" class="btn btn-block">Calculate Casualty Exposure &amp; ROI</button>
                     </form>
                     <div id="risk-result" class="calc-result">
                         <h3>Casualty Benchmark &amp; Payback Summary</h3>
                         <div class="result-grid">
                             <div class="result-item">
                                 <span class="result-label">Avg. Industry Claim Benchmark</span>
-                                <span class="result-value gold" id="risk-claim">$650,000</span>
+                                <span class="result-value" id="risk-claim">$650,000</span>
                             </div>
                             <div class="result-item">
                                 <span class="result-label">Owner Direct Exposure (Deductible + Off-Hire)</span>
@@ -206,8 +206,8 @@
                             Based on The Swedish Club / UK P&amp;I / EMSA machinery claim benchmarks ($344K fuel, $650K avg. ME, $763K-$926K lube oil, $1.2M crankshaft) assuming 1 prevented off-hire casualty (15-25 repair days + $150K H&amp;M deductible). Fleet pricing (10+ ships): $4,000 turnkey setup + $500/mo SaaS.
                         </p>
                         <div class="result-actions">
-                            <button onclick="openXrayModal()" class="btn btn-gold" style="margin-right:10px;">View 48h X-Ray Data Checklist</button>
-                            <button onclick="openAuditModal()" class="btn btn-secondary">Request Pilot / Pre-Purchase Audit</button>
+                            <button type="button" onclick="openXrayModal()" class="btn">View 48h X-Ray Data Checklist</button>
+                            <button type="button" onclick="openAuditModal()" class="btn">Request Pilot / Pre-Purchase Audit</button>
                         </div>
                     </div>
                 </div>
@@ -215,10 +215,10 @@
         </div>
     </section>
 
-    <!-- NEW SECTION: FLEETGUARD EDGE & 48H DIGITAL X-RAY -->
+    <!-- FLEETGUARD EDGE & 48H DIGITAL X-RAY -->
     <section id="fleetguard" class="fleetguard-section">
         <div class="container">
-            <span class="sub-heading text-center" style="color: #C5A059;">PREDICTIVE DIAGNOSTICS &amp; PRE-PURCHASE INTELLIGENCE</span>
+            <span class="sub-heading text-center">PREDICTIVE DIAGNOSTICS &amp; PRE-PURCHASE INTELLIGENCE</span>
             <h2 class="section-title text-center">FleetGuard Edge v0.8 &amp; 48-Hour Digital X-Ray</h2>
             <p class="section-desc text-center">
                 Cross-vendor Engine Room and Bridge intelligence built on 81 verified casualty patterns from MAIB, NTSB, TSB, ATSB, NSIA, and GISIS investigations across all 7 commercial fleet archetypes.
@@ -261,8 +261,8 @@
                     <p>Pair your physical pre-purchase inspection with our 48-hour Digital X-Ray comparison—or book a low-risk 60-day Read-Only pilot during your next port stay or dry-docking.</p>
                 </div>
                 <div class="fg-banner-actions">
-                    <button onclick="openXrayModal()" class="btn btn-gold">3 Files Needed for X-Ray</button>
-                    <button onclick="openAuditModal()" class="btn btn-primary">Book Pilot / X-Ray</button>
+                    <button type="button" onclick="openXrayModal()" class="btn">3 Files Needed for X-Ray</button>
+                    <button type="button" onclick="openAuditModal()" class="btn">Book Pilot / X-Ray</button>
                 </div>
             </div>
         </div>
@@ -360,11 +360,11 @@
                         <li>ESD &amp; WAPS technology selection</li>
                         <li>CAPEX / OPEX &amp; Payback calculation</li>
                     </ul>
-                    <button onclick="openAuditModal()" class="btn btn-secondary" style="margin-top:15px; width:100%;">Order Assessment</button>
+                    <button type="button" onclick="openAuditModal()" class="btn btn-block">Order Assessment</button>
                 </div>
 
-                <div class="service-package-card gold-featured">
-                    <div class="badge-card badge-card-gold">NEW • PRE-PURCHASE</div>
+                <div class="service-package-card">
+                    <div class="badge-card">NEW • PRE-PURCHASE</div>
                     <h3>Pre-Purchase Survey &amp; 48h Digital X-Ray</h3>
                     <p class="package-desc">Physical vessel inspection paired with deep 30-day AMS, NMEA &amp; CII log auditing for Panamax, Supramax, and mixed fleets.</p>
                     <ul>
@@ -372,10 +372,10 @@
                         <li>48h hidden fault &amp; Cat Fines log audit</li>
                         <li>CAPEX negotiation &amp; spoofing check</li>
                     </ul>
-                    <button onclick="openAuditModal()" class="btn btn-gold" style="margin-top:15px; width:100%;">Order Pre-Purchase Audit</button>
+                    <button type="button" onclick="openAuditModal()" class="btn btn-block">Order Pre-Purchase Audit</button>
                 </div>
 
-                <div class="service-package-card featured">
+                <div class="service-package-card">
                     <div class="badge-card">RECOMMENDED</div>
                     <h3>Full Shipboard Audit &amp; Repair Spec</h3>
                     <p class="package-desc">Comprehensive physical inspection of all engine room systems, pumps, automation, and hull performance by senior marine engineers.</p>
@@ -384,7 +384,7 @@
                         <li>Machinery &amp; Automation overhaul plan</li>
                         <li>Complete Technical Repair Specification</li>
                     </ul>
-                    <button onclick="openAuditModal()" class="btn btn-primary" style="margin-top:15px; width:100%;">Request Audit</button>
+                    <button type="button" onclick="openAuditModal()" class="btn btn-block">Request Audit</button>
                 </div>
 
                 <div class="service-package-card">
@@ -395,7 +395,7 @@
                         <li>Read-Only NMEA/Modbus + LoRa setup</li>
                         <li>Post-overhaul break-in monitoring</li>
                     </ul>
-                    <button onclick="openAuditModal()" class="btn btn-secondary" style="margin-top:15px; width:100%;">Book Supervision</button>
+                    <button type="button" onclick="openAuditModal()" class="btn btn-block">Book Supervision</button>
                 </div>
             </div>
         </div>
@@ -411,24 +411,24 @@
                 <div class="about-content">
                     <span class="sub-heading">TECHNICAL EXCELLENCE &amp; LEADERSHIP</span>
                     <h2>Andrei Simakin</h2>
-                    <p class="role-title" style="color: #C5A059; font-weight: 600; margin-bottom: 15px;">Senior Marine Engineer, Technical Director &amp; Fleet Management Consultant</p>
-                    <p class="about-text" style="line-height: 1.6; opacity: 0.9; margin-bottom: 20px;">
+                    <p class="role-title">Senior Marine Engineer, Technical Director &amp; Fleet Management Consultant</p>
+                    <p class="about-text">
                         Over 16 years of executive leadership across international fleet operations, ship repair, and shipyard oversight. Former Technical Fleet Superintendent and Chief Engineer on heavy Ro-Ro, reefer, and bulk carrier fleets (including 10 years with Cobelfret, Norbulk Shipping, Green Reefers / Green Management, and Garland Shipping / Demetra Holding). Specializing in ship operations, engine maintenance, pre-purchase auditing, predictive diagnostics, and complex vessel retrofits. Delivering practical engineering solutions for IMO Green compliance, EU ETS strategies, and fleet reliability.
                     </p>
 
-                    <div class="tags-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Marine Engineering</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Pre-Purchase &amp; Digital X-Ray</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Onboard Diagnostics &amp; Edge AI</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Decarbonization &amp; CII</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Shipyard Supervision</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Class Plan Approval</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">EU ETS &amp; FuelEU Strategies</span>
-                        <span class="tag" style="background: #222; border: 1px solid #C5A059; color: #fff; padding: 6px 14px; border-radius: 20px; font-size: 0.85em;">Asset Lifecycle Optimization</span>
+                    <div class="tags-container">
+                        <span class="tag">Marine Engineering</span>
+                        <span class="tag">Pre-Purchase &amp; Digital X-Ray</span>
+                        <span class="tag">Onboard Diagnostics &amp; Edge AI</span>
+                        <span class="tag">Decarbonization &amp; CII</span>
+                        <span class="tag">Shipyard Supervision</span>
+                        <span class="tag">Class Plan Approval</span>
+                        <span class="tag">EU ETS &amp; FuelEU Strategies</span>
+                        <span class="tag">Asset Lifecycle Optimization</span>
                     </div>
 
-                    <div style="border-left: 3px solid #C5A059; padding-left: 12px; opacity: 0.9; font-size: 0.9em;">
-                        <strong style="color: #C5A059;">Key Track Record:</strong> Cobelfret, Green Reefers / Green Management, Norbulk Shipping, Garland Shipping (Demetra Holding), BLRT Group, Huafeng Zhoushan Shipyard, and Transbosphor Maritime.
+                    <div class="track-record-box">
+                        <strong>Key Track Record:</strong> Cobelfret, Green Reefers / Green Management, Norbulk Shipping, Garland Shipping (Demetra Holding), BLRT Group, Huafeng Zhoushan Shipyard, and Transbosphor Maritime.
                     </div>
                 </div>
             </div>
@@ -465,51 +465,52 @@
     </section>
 
     <!-- ENDORSEMENTS SECTION -->
-    <section id="endorsements" style="padding: 80px 20px; background-color: #121212; border-top: 1px solid #333;">
-      <div style="max-width: 1200px; margin: 0 auto;">
-        <h2 style="text-align: center; color: #ffffff; margin-bottom: 10px; font-size: 2.5em; font-weight: 600;">Professional Endorsements</h2>
-        <p style="text-align: center; color: #C5A059; margin-bottom: 50px; font-size: 1.1em; opacity: 0.9;">
+    <section id="endorsements" class="endorsements-section">
+      <div class="container">
+        <span class="sub-heading text-center">INDUSTRY TRUST</span>
+        <h2 class="section-title text-center">Professional Endorsements</h2>
+        <p class="section-desc text-center">
           Trusted by industry leaders, shipyard executives, and fleet managers worldwide.
         </p>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
-          <div style="background: #1a1a1a; border: 1px solid #C5A059; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
-            <p style="font-style: italic; color: #ffffff; opacity: 0.9; margin-bottom: 20px; line-height: 1.6;">
+        <div class="endorsements-grid">
+          <div class="endorsement-card">
+            <p class="endorsement-quote">
               "In a volatile global shipping market, the demand for elite crisis-architects and technical managers who can successfully execute complex shipyard transformations and resolve high-stakes engineering failures is critical."
             </p>
             <div>
-              <h4 style="color: #C5A059; margin: 0 0 4px 0; font-size: 1.1em;">Captain Mustafa CAN</h4>
-              <p style="color: #C5A059; font-size: 0.85em; opacity: 0.8; margin: 0;">Exec. Director &amp; CEO, Transbosphor Maritime, Istanbul</p>
+              <h4 class="endorsement-author">Captain Mustafa CAN</h4>
+              <p class="endorsement-role">Exec. Director &amp; CEO, Transbosphor Maritime, Istanbul</p>
             </div>
           </div>
 
-          <div style="background: #1a1a1a; border: 1px solid #C5A059; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
-            <p style="font-style: italic; color: #ffffff; opacity: 0.9; margin-bottom: 20px; line-height: 1.6;">
+          <div class="endorsement-card">
+            <p class="endorsement-quote">
               "Unlike standard consultants, he possesses a rare mastery of practical decarbonization retrofits, translating complex regulatory requirements into precise, executable shipyard production packages."
             </p>
             <div>
-              <h4 style="color: #C5A059; margin: 0 0 4px 0; font-size: 1.1em;">Vincent Chen</h4>
-              <p style="color: #C5A059; font-size: 0.85em; opacity: 0.8; margin: 0;">Commercial Director &amp; Vice GM, Huafeng Zhoushan Shipyard, China</p>
+              <h4 class="endorsement-author">Vincent Chen</h4>
+              <p class="endorsement-role">Commercial Director &amp; Vice GM, Huafeng Zhoushan Shipyard, China</p>
             </div>
           </div>
 
-          <div style="background: #1a1a1a; border: 1px solid #C5A059; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
-            <p style="font-style: italic; color: #ffffff; opacity: 0.9; margin-bottom: 20px; line-height: 1.6;">
+          <div class="endorsement-card">
+            <p class="endorsement-quote">
               "During his tenure managing critical upgrade projects at our facilities, Mr. Simakin demonstrated extraordinary capabilities as a Senior Marine Engineer and Crisis-Architect..."
             </p>
             <div>
-              <h4 style="color: #C5A059; margin: 0 0 4px 0; font-size: 1.1em;">Gabriel Avanesov</h4>
-              <p style="color: #C5A059; font-size: 0.85em; opacity: 0.8; margin: 0;">Senior Key Clients Manager, BLRT Grupp (Tallinn Shipyard)</p>
+              <h4 class="endorsement-author">Gabriel Avanesov</h4>
+              <p class="endorsement-role">Senior Key Clients Manager, BLRT Grupp (Tallinn Shipyard)</p>
             </div>
           </div>
 
-          <div style="background: #1a1a1a; border: 1px solid #C5A059; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; justify-content: space-between;">
-            <p style="font-style: italic; color: #ffffff; opacity: 0.9; margin-bottom: 20px; line-height: 1.6;">
+          <div class="endorsement-card">
+            <p class="endorsement-quote">
               "His asset lifecycle optimization frameworks—auditing maintenance schedules and structural integrity to minimize degradation—directly aligned asset OPEX with long-term investment goals."
             </p>
             <div>
-              <h4 style="color: #C5A059; margin: 0 0 4px 0; font-size: 1.1em;">Capt. Valeriy Duryagin</h4>
-              <p style="color: #C5A059; font-size: 0.85em; opacity: 0.8; margin: 0;">Fleet Manager (DPA, CSO), Green Management, Poland</p>
+              <h4 class="endorsement-author">Capt. Valeriy Duryagin</h4>
+              <p class="endorsement-role">Fleet Manager (DPA, CSO), Green Management, Poland</p>
             </div>
           </div>
         </div>
@@ -554,14 +555,14 @@
                     <span class="card-link-text">Read / Download Analysis &rarr;</span>
                 </a>
 
-                <div onclick="openXrayModal()" class="library-card" style="border-color: rgba(197, 160, 89, 0.45);">
+                <div onclick="openXrayModal()" class="library-card">
                     <div class="doc-header">
-                        <span class="doc-type" style="color: #C5A059;">PRE-PURCHASE BRIEF</span>
+                        <span class="doc-type">PRE-PURCHASE BRIEF</span>
                         <span class="doc-icon">🩺</span>
                     </div>
                     <h3>48h Vessel Digital X-Ray Checklist</h3>
                     <p>Exact 3 read-only log exports (AMS CSV, NMEA-only VDR without audio, and Noon Reports) needed to audit a vessel remotely.</p>
-                    <span class="card-link-text" style="color: #C5A059;">Open Data Checklist &rarr;</span>
+                    <span class="card-link-text">Open Data Checklist &rarr;</span>
                 </div>
 
                 <a href="https://doi.org/10.5281/zenodo.25186887" target="_blank" class="library-card">
@@ -583,74 +584,74 @@
         <span class="sub-heading text-center">GLOBAL NETWORK</span>
         <h2 class="section-title text-center">Strategic Partners &amp; Regional Experts</h2>
         <div class="partners-grid">
-          <div class="partner-card expert-card">
-              <div style="margin-bottom: 15px; width: 100%; height: 360px; overflow: hidden; border-radius: 8px; border: 1px solid #C5A059;">
-                  <img src="tom-martin.jpg" alt="Tom Martin - Regional Partner (South Africa)" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%;">
+          <div class="partner-card">
+              <div class="partner-photo-box">
+                  <img src="tom-martin.jpg" alt="Tom Martin - Regional Partner (South Africa)">
               </div>
               <h3>Tom Martin</h3>
-              <p style="color: #C5A059; font-weight: bold; margin-bottom: 5px;">Regional Partner (South Africa)</p>
-              <p style="font-size: 0.9em; opacity: 0.85; margin-bottom: 8px;">Chief Executive Officer, Marine Modernization &amp; Advisory.</p>
-              <p style="font-size: 0.85em; opacity: 0.7;">
-                <strong style="color: #C5A059;">Company:</strong> Nouum Engineering Pty Ltd<br>
-                📧 <a href="mailto:tom.martin@nouum.com" style="color: inherit; text-decoration: none;">tom.martin@nouum.com</a><br>
-                📞 <a href="tel:+27212011468" style="color: inherit; text-decoration: none;">+27 21 201 1468</a><br>
-                🌐 <a href="https://www.nouum.com" target="_blank" style="color: #C5A059; text-decoration: underline;">www.nouum.com</a>
+              <p class="partner-role">Regional Partner (South Africa)</p>
+              <p class="partner-desc">Chief Executive Officer, Marine Modernization &amp; Advisory.</p>
+              <p class="partner-meta">
+                <strong>Company:</strong> Nouum Engineering Pty Ltd<br>
+                📧 <a href="mailto:tom.martin@nouum.com">tom.martin@nouum.com</a><br>
+                📞 <a href="tel:+27212011468">+27 21 201 1468</a><br>
+                🌐 <a href="https://www.nouum.com" target="_blank" class="partner-web">www.nouum.com</a>
               </p>
           </div>
 
-          <div class="partner-card expert-card">
-              <div style="margin-bottom: 15px; width: 100%; height: 360px; overflow: hidden; border-radius: 8px; border: 1px solid #C5A059;">
-                  <img src="janusz-jmarine.jpg" alt="Janusz Masztalerz - Regional Partner (Poland)" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%;">
+          <div class="partner-card">
+              <div class="partner-photo-box">
+                  <img src="janusz-jmarine.jpg" alt="Janusz Masztalerz - Regional Partner (Poland)">
               </div>
               <h3>Janusz Masztalerz</h3>
-              <p style="color: #C5A059; font-weight: bold; margin-bottom: 5px;">Regional Partner (Poland)</p>
-              <p style="font-size: 0.9em; opacity: 0.85; margin-bottom: 8px;">Green Maritime Technologies &amp; Technical Advisory.</p>
-              <p style="font-size: 0.85em; opacity: 0.7;">
-                <strong style="color: #C5A059;">Company:</strong> J-Marine<br>
-                📧 <a href="mailto:office@j-marine.com.pl" style="color: inherit; text-decoration: none;">office@j-marine.com.pl</a><br>
-                📞 <a href="tel:+48500029346" style="color: inherit; text-decoration: none;">+48 500 029 346</a><br>
-                🌐 <a href="http://www.j-marine.com.pl" target="_blank" style="color: #C5A059; text-decoration: underline;">www.j-marine.com.pl</a>
+              <p class="partner-role">Regional Partner (Poland)</p>
+              <p class="partner-desc">Green Maritime Technologies &amp; Technical Advisory.</p>
+              <p class="partner-meta">
+                <strong>Company:</strong> J-Marine<br>
+                📧 <a href="mailto:office@j-marine.com.pl">office@j-marine.com.pl</a><br>
+                📞 <a href="tel:+48500029346">+48 500 029 346</a><br>
+                🌐 <a href="http://www.j-marine.com.pl" target="_blank" class="partner-web">www.j-marine.com.pl</a>
               </p>
           </div>
 
-          <div class="partner-card expert-card">
-              <div style="margin-bottom: 15px; width: 100%; height: 360px; overflow: hidden; border-radius: 8px; border: 1px solid #C5A059;">
-                  <img src="earnest-fernando.jpg" alt="Earnest V. Fernando" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%;">
+          <div class="partner-card">
+              <div class="partner-photo-box">
+                  <img src="earnest-fernando.jpg" alt="Earnest V. Fernando">
               </div>
               <h3>Earnest V. Fernando</h3>
-              <p style="color: #C5A059; font-weight: bold; margin-bottom: 5px;">Regional Partner (India)</p>
-              <p style="font-size: 0.9em; opacity: 0.85; margin-bottom: 8px;">Chief Eng (MEO Cl-I) F I Mar E. Marine Engineering.</p>
-              <p style="font-size: 0.85em; opacity: 0.7;">
-                <strong style="color: #C5A059;">Company:</strong> Jothi Marine Engineering<br>
-                📧 <a href="mailto:technical@jothimarineservices.com" style="color: inherit; text-decoration: none;">technical@jothimarineservices.com</a><br>
-                📞 <a href="tel:+919629598084" style="color: inherit; text-decoration: none;">+91 96295 98084</a><br>
-                🌐 <a href="http://www.jothimarineservices.com" target="_blank" style="color: #C5A059; text-decoration: underline;">www.jothimarineservices.com</a>
+              <p class="partner-role">Regional Partner (India)</p>
+              <p class="partner-desc">Chief Eng (MEO Cl-I) F I Mar E. Marine Engineering.</p>
+              <p class="partner-meta">
+                <strong>Company:</strong> Jothi Marine Engineering<br>
+                📧 <a href="mailto:technical@jothimarineservices.com">technical@jothimarineservices.com</a><br>
+                📞 <a href="tel:+919629598084">+91 96295 98084</a><br>
+                🌐 <a href="http://www.jothimarineservices.com" target="_blank" class="partner-web">www.jothimarineservices.com</a>
               </p>
           </div>
 
-          <div class="partner-card expert-card">
-              <div style="margin-bottom: 15px; width: 100%; height: 360px; overflow: hidden; border-radius: 8px; border: 1px solid #C5A059;">
-                  <img src="rushan-hameed.jpg" alt="Rushan Hameed" style="width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%;">
+          <div class="partner-card">
+              <div class="partner-photo-box">
+                  <img src="rushan-hameed.jpg" alt="Rushan Hameed">
               </div>
               <h3>Rushan Hameed</h3>
-              <p style="color: #C5A059; font-weight: bold; margin-bottom: 5px;">Regional Partner (Sri Lanka)</p>
-              <p style="font-size: 0.9em; opacity: 0.85; margin-bottom: 8px;">Decarbonization &amp; Port Agency Services.</p>
-              <p style="font-size: 0.85em; opacity: 0.7;">
-                <strong style="color: #C5A059;">Company:</strong> Omega Shipping (Pvt) Ltd<br>
-                📧 <a href="mailto:operations@omegashipping.net" style="color: inherit; text-decoration: none;">operations@omegashipping.net</a><br>
-                📞 <a href="tel:+94778861887" style="color: inherit; text-decoration: none;">+94 77 8861887</a><br>
-                🌐 <a href="http://www.omegashipping.net" target="_blank" style="color: #C5A059; text-decoration: underline;">www.omegashipping.net</a>
+              <p class="partner-role">Regional Partner (Sri Lanka)</p>
+              <p class="partner-desc">Decarbonization &amp; Port Agency Services.</p>
+              <p class="partner-meta">
+                <strong>Company:</strong> Omega Shipping (Pvt) Ltd<br>
+                📧 <a href="mailto:operations@omegashipping.net">operations@omegashipping.net</a><br>
+                📞 <a href="tel:+94778861887">+94 77 8861887</a><br>
+                🌐 <a href="http://www.omegashipping.net" target="_blank" class="partner-web">www.omegashipping.net</a>
               </p>
           </div>
 
           <div class="partner-card">
             <h3>ZHOUSHAN HUAFENG SHIP YARD CO.,LTD</h3>
-            <p>Ship Repair &amp; Dry-Docking Facilities (Zhoushan, China)</p>
+            <p class="partner-desc">Ship Repair &amp; Dry-Docking Facilities (Zhoushan, China)</p>
           </div>
 
           <div class="partner-card">
             <h3>QMI Technical Co., Ltd</h3>
-            <p>Shipyard &amp; Engineering Services (Vietnam)</p>
+            <p class="partner-desc">Shipyard &amp; Engineering Services (Vietnam)</p>
           </div>
         </div>
       </div>
@@ -659,7 +660,11 @@
     <!-- FOOTER -->
     <footer id="contact">
         <div class="container">
-            <p>&copy; 2026 Fleet Experts Solutions. All rights reserved. | fleetexperts.solutions</p>
+            <p>
+                &copy; 2026 Fleet Experts Solutions | fleetexperts.solutions |
+                <a href="tel:+995511727420">+995 511 727 420</a> (Mobile / WhatsApp Business) |
+                <a href="mailto:a.simakin@fleetexperts.solutions">a.simakin@fleetexperts.solutions</a>
+            </p>
         </div>
     </footer>
 
@@ -670,20 +675,20 @@
         <div class="modal-header">
             <img src="logo-iggdrasil.jpg" alt="Fleet Experts Solutions Logo" class="modal-logo" />
             <h3>Request Technical Audit or Pilot</h3>
-            <p class="modal-subtitle">Send an email request directly to Andrei Simakin or select an instant messenger option.</p>
+            <p class="modal-subtitle">Send an email request directly to Andrei Simakin or reach out via phone / WhatsApp Business.</p>
         </div>
 
-        <a href="mailto:a.simakin@fleetexperts.solutions?subject=Audit%20%2F%20FleetGuard%20Request%20-%20Fleet%20Experts%20Solutions&body=Hello%20Andrei,%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20audit%20%2F%20Digital%20X-Ray%20%2F%20FleetGuard%20pilot.%0D%0A%0D%0AVessel%20Type%20%26%20Count:%20%0D%0AKey%20Objectives%20(Pre-Purchase,%20Digital%20X-Ray,%20FleetGuard,%20CII):%20%0D%0A%0D%0ABest%20regards," class="btn-email-direct">
+        <a href="mailto:a.simakin@fleetexperts.solutions?subject=Audit%20%2F%20FleetGuard%20Request%20-%20Fleet%20Experts%20Solutions&body=Hello%20Andrei,%0D%0A%0D%0AI%20would%20like%20to%20request%20a%20technical%20audit%20%2F%20Digital%20X-Ray%20%2F%20FleetGuard%20pilot.%0D%0A%0D%0AVessel%20Type%20%26%20Count:%20%0D%0AKey%20Objectives%20(Pre-Purchase,%20Digital%20X-Ray,%20FleetGuard,%20CII):%20%0D%0A%0D%0ABest%20regards," class="btn btn-block">
             ✉️ Send Email Request
         </a>
         <hr class="modal-divider" />
         <div class="direct-contacts">
-          <div class="direct-contacts-title">Direct Messaging</div>
+          <div class="direct-contacts-title">Direct Messaging &amp; Phone (Georgia)</div>
           <ul class="direct-contacts-list">
+            <li>📱 <a href="https://wa.me/995511727420" target="_blank">WhatsApp Business (+995 511 727 420)</a></li>
+            <li>📞 <a href="tel:+995511727420">Mobile: +995 511 727 420</a></li>
             <li>💬 <a href="https://t.me/aNdReY_0670" target="_blank">Telegram Direct</a></li>
-            <li>📱 <a href="https://wa.me/79219653622" target="_blank">WhatsApp Direct</a></li>
             <li>💼 <a href="https://www.linkedin.com/in/andrei-simakin-7b413840" target="_blank">LinkedIn Profile</a></li>
-            <li>📧 <a href="mailto:andrei@fleetexperts.solutions">Copy Email</a></li>
           </ul>
         </div>
       </div>
@@ -711,58 +716,69 @@
                 Daily voyage summary for the last 3-6 months (distance, speed, RPM, fuel consumption, sea state).
             </li>
         </ul>
-        <button onclick="closeXrayModal(); openAuditModal();" class="btn btn-primary btn-block">Request 48h Digital X-Ray Audit</button>
+        <button type="button" onclick="closeXrayModal(); openAuditModal();" class="btn btn-block">Request 48h Digital X-Ray Audit</button>
       </div>
     </div>
 
     <!-- DYNAMIC CALCULATORS & MODAL SCRIPTS -->
     <script>
     function switchEstimatorTab(tab) {
-        const isCii = (tab === 'cii');
-        document.getElementById('panel-cii').classList.toggle('hidden', !isCii);
-        document.getElementById('panel-risk').classList.toggle('hidden', isCii);
-        document.getElementById('tab-btn-cii').classList.toggle('active', isCii);
-        document.getElementById('tab-btn-risk').classList.toggle('active', !isCii);
+        var isCii = (tab === 'cii');
+        var pCii = document.getElementById('panel-cii');
+        var pRisk = document.getElementById('panel-risk');
+        var bCii = document.getElementById('tab-btn-cii');
+        var bRisk = document.getElementById('tab-btn-risk');
+        if (pCii && pRisk) {
+            pCii.style.display = isCii ? 'block' : 'none';
+            pRisk.style.display = isCii ? 'none' : 'block';
+            pCii.classList.toggle('hidden', !isCii);
+            pRisk.classList.toggle('hidden', isCii);
+        }
+        if (bCii && bRisk) {
+            bCii.classList.toggle('active', isCii);
+            bRisk.classList.toggle('active', !isCii);
+        }
     }
 
     function calculateProject() {
-        const dwt = parseFloat(document.getElementById('dwt').value) || 58000;
-        const startRating = document.getElementById('cii-rating').value;
-        const wind = document.getElementById('tech-wind').checked ? 8 : 0;
-        const vfd = document.getElementById('tech-vfd').checked ? 3 : 0;
-        const esd = document.getElementById('tech-esd').checked ? 5 : 0;
-        const hull = document.getElementById('tech-hull').checked ? 6 : 0;
-        let totalSavings = wind + vfd + esd + hull;
+        var dwt = parseFloat(document.getElementById('dwt').value) || 58000;
+        var startRating = document.getElementById('cii-rating').value;
+        var wind = document.getElementById('tech-wind').checked ? 8 : 0;
+        var vfd = document.getElementById('tech-vfd').checked ? 3 : 0;
+        var esd = document.getElementById('tech-esd').checked ? 5 : 0;
+        var hull = document.getElementById('tech-hull').checked ? 6 : 0;
+        var totalSavings = wind + vfd + esd + hull;
         if (totalSavings === 0) totalSavings = 5;
 
-        const ratingsOrder = ['E', 'D', 'C', 'B', 'A'];
-        let currentIndex = ratingsOrder.indexOf(startRating);
-        let gradeJump = 1;
+        var ratingsOrder = ['E', 'D', 'C', 'B', 'A'];
+        var currentIndex = ratingsOrder.indexOf(startRating);
+        var gradeJump = 1;
         if (totalSavings >= 10 && totalSavings < 18) gradeJump = 2;
         if (totalSavings >= 18) gradeJump = 3;
-        let newIndex = Math.min(currentIndex + gradeJump, 4);
-        let finalRating = ratingsOrder[newIndex];
+        var newIndex = Math.min(currentIndex + gradeJump, 4);
+        var finalRating = ratingsOrder[newIndex];
 
-        let ratingText = "Grade " + finalRating;
+        var ratingText = "Grade " + finalRating;
         if (finalRating === 'B' || finalRating === 'A') {
             ratingText = "Grade " + finalRating + " (Sustainable)";
         }
-        const annualCo2Saved = Math.round((dwt * 0.12) * (totalSavings / 100));
+        var annualCo2Saved = Math.round((dwt * 0.12) * (totalSavings / 100));
         document.getElementById('res-fuel').innerText = '~' + totalSavings + '%';
         document.getElementById('res-cii').innerText = ratingText;
         document.getElementById('res-co2').innerText = '~' + annualCo2Saved.toLocaleString() + ' MT / year';
 
-        document.getElementById('calc-result').classList.remove('hidden');
+        var resBox = document.getElementById('calc-result');
+        resBox.classList.remove('hidden');
+        resBox.style.display = 'block';
     }
 
     function calculateRiskROI() {
-        const fleetType = document.getElementById('risk-fleet-type').value;
-        const vessels = Math.max(1, parseInt(document.getElementById('risk-vessels').value, 10) || 1);
-        const charter = Math.max(2000, parseFloat(document.getElementById('risk-charter').value) || 14000);
-        const mode = document.getElementById('risk-mode').value;
+        var fleetType = document.getElementById('risk-fleet-type').value;
+        var vessels = Math.max(1, parseInt(document.getElementById('risk-vessels').value, 10) || 1);
+        var charter = Math.max(2000, parseFloat(document.getElementById('risk-charter').value) || 14000);
+        var mode = document.getElementById('risk-mode').value;
 
-        // Industry claim benchmarks (The Swedish Club / UK P&I / EMSA) & typical repair days
-        const profiles = {
+        var profiles = {
             bulker:    { claim: 650000, days: 20, ded: 150000 },
             container: { claim: 850000, days: 18, ded: 200000 },
             tanker:    { claim: 900000, days: 22, ded: 200000 },
@@ -771,25 +787,25 @@
             roro:      { claim: 926000, days: 22, ded: 200000 },
             ice:       { claim: 800000, days: 24, ded: 200000 }
         };
-        const prof = profiles[fleetType] || profiles.bulker;
-        const ownerDirectPerEvent = prof.ded + (prof.days * charter);
+        var prof = profiles[fleetType] || profiles.bulker;
+        var ownerDirectPerEvent = prof.ded + (prof.days * charter);
 
-        let perVesselYr1 = 0;
-        let pricingNote = "";
+        var perVesselYr1 = 0;
+        var pricingNote = "";
         if (mode === 'xray') {
             perVesselYr1 = vessels >= 10 ? 2000 : 2500;
             pricingNote = "48h Digital X-Ray fee ($" + perVesselYr1.toLocaleString() + "/vessel): compares 1 prevented hidden-defect casualty ($" +
                 ownerDirectPerEvent.toLocaleString() + " deductible + " + prof.days + "d off-hire) against remote audit cost.";
         } else {
-            const setup = vessels >= 10 ? 4000 : 4800;
-            const monthly = vessels >= 10 ? 500 : 650;
+            var setup = vessels >= 10 ? 4000 : 4800;
+            var monthly = vessels >= 10 ? 500 : 650;
             perVesselYr1 = setup + (monthly * 12);
             pricingNote = "FleetGuard Edge v0.8 (" + (vessels >= 10 ? "10+ Fleet Rate" : "Standard Rate") + ": $" +
                 setup.toLocaleString() + " turnkey setup + $" + monthly + "/mo SaaS): payback calculated against 1 prevented machinery/blackout event across a single vessel.";
         }
 
-        const totalFleetYr1 = perVesselYr1 * vessels;
-        const paybackSingle = Math.round(ownerDirectPerEvent / perVesselYr1);
+        var totalFleetYr1 = perVesselYr1 * vessels;
+        var paybackSingle = Math.round(ownerDirectPerEvent / perVesselYr1);
 
         document.getElementById('risk-claim').innerText = '$' + prof.claim.toLocaleString();
         document.getElementById('risk-owner').innerText = '$' + ownerDirectPerEvent.toLocaleString();
@@ -798,30 +814,31 @@
     }
 
     function openAuditModal() {
-        const modal = document.getElementById("auditModal");
+        var modal = document.getElementById("auditModal");
         if (modal) modal.style.display = "flex";
     }
     function closeAuditModal() {
-        const modal = document.getElementById("auditModal");
+        var modal = document.getElementById("auditModal");
         if (modal) modal.style.display = "none";
     }
     function openXrayModal() {
-        const modal = document.getElementById("xrayModal");
+        var modal = document.getElementById("xrayModal");
         if (modal) modal.style.display = "flex";
     }
     function closeXrayModal() {
-        const modal = document.getElementById("xrayModal");
+        var modal = document.getElementById("xrayModal");
         if (modal) modal.style.display = "none";
     }
 
     window.onclick = function(event) {
-        const auditModal = document.getElementById("auditModal");
-        const xrayModal = document.getElementById("xrayModal");
+        var auditModal = document.getElementById("auditModal");
+        var xrayModal = document.getElementById("xrayModal");
         if (event.target === auditModal) auditModal.style.display = "none";
         if (event.target === xrayModal) xrayModal.style.display = "none";
     }
 
     window.addEventListener('DOMContentLoaded', function() {
+        switchEstimatorTab('cii');
         calculateProject();
         calculateRiskROI();
     });
