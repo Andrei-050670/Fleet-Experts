@@ -367,18 +367,23 @@
                         </div>
                         <div class="form-group full-width">
                             <label>Target Retrofit Technologies</label>
+                            <div class="form-group full-width">
+                            <label>Target Retrofit &amp; Digital Optimization Technologies</label>
                             <div class="checkbox-group">
                                 <label class="checkbox-label">
-                                    <input type="checkbox" id="tech-wind" value="8" checked> Wind-Assisted Propulsion (Rotor Sails / Rigid Wings)
+                                    <input type="checkbox" id="tech-eco" value="7" checked> Digital Operational &amp; Autopilot Optimization (EcoPulse, Zero Dry-Dock)
                                 </label>
                                 <label class="checkbox-label">
-                                    <input type="checkbox" id="tech-vfd" value="3" checked> Variable Frequency Drives (VFD Pumps &amp; Fans)
+                                    <input type="checkbox" id="tech-vfd" value="5" checked> Variable Frequency Drives (VFD Pumps &amp; Fans)
                                 </label>
                                 <label class="checkbox-label">
-                                    <input type="checkbox" id="tech-esd" value="5" checked> Energy Saving Devices (Mewis Duct / Boss Cap Fins)
+                                    <input type="checkbox" id="tech-hull" value="5" checked> Silicone / Graphite Hydrophobic Coatings &amp; Hull Cleaning
                                 </label>
                                 <label class="checkbox-label">
-                                    <input type="checkbox" id="tech-hull" value="6" checked> Silicone / Graphite Hydrophobic Coatings
+                                    <input type="checkbox" id="tech-esd" value="5"> Energy Saving Devices (Mewis Duct / Boss Cap Fins)
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="tech-wind" value="8"> Wind-Assisted Propulsion (Rotor Sails / Rigid Wings)
                                 </label>
                             </div>
                         </div>
@@ -717,7 +722,7 @@
             <li>📱 <a href="https://wa.me/995511727420" target="_blank">WhatsApp Business (+995 511 727 420)</a></li>
             <li>📞 <a href="tel:+995511727420">Mobile: +995 511 727 420</a></li>
             <li>💬 <a href="https://t.me/aNdReY_0670" target="_blank">Telegram Direct</a></li>
-            <li>💼 <a href="https://www.linkedin.com/in/andrei-simakin-7b413840" target="_blank">LinkedIn Profile</a></li>
+            <li>📰 <a href="https://andreisimakin.substack.com/p/digital-scouts-how-to-build-autonomous" target="_blank">R&amp;D Briefs (Substack)</a></li>
           </ul>
         </div>
       </div>
@@ -787,14 +792,15 @@
         }
     }
 
-    function calculateProject() {
+   function calculateProject() {
         var dwt = parseFloat(document.getElementById('dwt').value) || 58000;
         var startRating = document.getElementById('cii-rating').value;
+        var eco = document.getElementById('tech-eco').checked ? 7 : 0;
         var wind = document.getElementById('tech-wind').checked ? 8 : 0;
-        var vfd = document.getElementById('tech-vfd').checked ? 3 : 0;
+        var vfd = document.getElementById('tech-vfd').checked ? 5 : 0;
         var esd = document.getElementById('tech-esd').checked ? 5 : 0;
-        var hull = document.getElementById('tech-hull').checked ? 6 : 0;
-        var totalSavings = wind + vfd + esd + hull;
+        var hull = document.getElementById('tech-hull').checked ? 5 : 0;
+        var totalSavings = eco + wind + vfd + esd + hull;
         if (totalSavings === 0) totalSavings = 5;
 
         var ratingsOrder = ['E', 'D', 'C', 'B', 'A'];
