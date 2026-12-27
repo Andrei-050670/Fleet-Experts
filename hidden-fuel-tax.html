@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Hidden $1,500/Day Fuel Tax: Intercoolers, WHRS &amp; Rudder Drag | Fleet Experts Solutions</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css?v=7">
+    <style>
+        .article-wrap { max-width: 840px; margin: 0 auto; padding: 55px 20px 80px 20px; }
+        .article-card { background: var(--bg-card); border: 1px solid var(--border-thin); border-radius: 12px; padding: 42px; }
+        .article-card h1 { color: #ffffff; font-size: 2.1rem; line-height: 1.25; margin-bottom: 14px; }
+        .article-lead { color: var(--accent-teal); font-size: 1.06rem; line-height: 1.55; margin-bottom: 26px; font-weight: 500; }
+        .article-card h2 { color: #ffffff; font-size: 1.36rem; margin: 30px 0 12px 0; border-left: 3px solid var(--accent-teal); padding-left: 12px; }
+        .article-card p { color: var(--text-muted); margin-bottom: 16px; font-size: 1rem; line-height: 1.7; }
+        .article-card ul { margin: 0 0 20px 22px; color: var(--text-main); }
+        .article-card li { margin-bottom: 9px; line-height: 1.6; }
+        .article-cta { margin-top: 32px; padding: 24px; background: var(--bg-inset); border: 1px solid var(--border-thin); border-radius: 10px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="brand-logo-container">
+                <img src="logo-iggdrasil.jpg" alt="Fleet Experts Solutions Logo" class="brand-logo-img" />
+                <div class="brand-text-block">
+                    <span class="brand-title">FLEET EXPERTS SOLUTIONS</span>
+                    <span class="brand-motto">Tími skiptir engu, lífið er allt</span>
+                </div>
+            </a>
+            <nav class="nav-menu">
+                <a href="index.html?tab=cii" class="nav-link">&larr; Back to CII &amp; Retrofits</a>
+                <a href="index.html?tab=fleetguard" class="btn">FleetGuard &amp; X-Ray</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="article-wrap">
+        <article class="article-card">
+            <span class="badge">THERMAL &amp; PROPULSION TELEMETRY • REAL ENGINE BENCHMARK</span>
+            <h1>The Hidden $1,500/Day Fuel Tax: Intercoolers, WHRS Vacuum Drift &amp; Rudder Drag</h1>
+            <p class="article-lead">
+                Why static high/low engine alarms miss silent thermal degradation—and how boundary-compensated Auto-Tare telemetry isolated real marine diesel intercooler fouling with 0.997 accuracy.
+            </p>
+
+            <p>
+                Most shipowners think fuel inefficiency shows up only on slow, fouling-covered older bulkers. In reality, even modern container ships and gas carriers fitted with advanced Waste Heat Recovery Systems (WHRS), steam turbines, and biofuel blends quietly bleed thousands of dollars per week through three invisible leaks.
+            </p>
+
+            <h2>1. Why Static Thresholds Miss Silent Efficiency Losses</h2>
+            <p>
+                Standard Alarm &amp; Monitoring Systems (AMS) only fire when a temperature or pressure crosses a hard danger setpoint. Long before an exhaust alarm rings, gradual fouling cuts plant efficiency:
+            </p>
+            <ul>
+                <li><strong>Charge Air Intercooler Fouling:</strong> As air-side or water-side deposits build up, scavenge air density drops, turbine inlet exhaust temperature creeps upward, and specific fuel oil consumption rises day after day without triggering a single alarm.</li>
+                <li><strong>WHRS Vacuum Condenser &amp; EGB Drift:</strong> On vessels running exhaust power turbines and steam turbines (with PTI/PTO shaft generators), even a slight vacuum condenser leak or economizer fouling silently cuts 300–800 kW of free electrical recovery—forcing an extra diesel generator online at $1,500–$3,000/day in distillate or biofuel burn.</li>
+                <li><strong>Autopilot &amp; Hull Slip Drag:</strong> Just 2–3 degrees of uncalibrated rudder hunting paired with moderate propeller slip adds 5–10% extra main engine fuel burn—invisible in 24-hour manual Noon averages.</li>
+            </ul>
+
+            <h2>2. Validated on a Real 257 kW Marine Turbo-Diesel (0.973–0.997 ROC-AUC)</h2>
+            <p>
+                Why don't conventional shore analytics catch this cleanly? Because comparing today's engine temperatures against a factory sea-trial table fails the moment seawater cooling temperature shifts from 12°C in Northern Europe to 30°C in the Red Sea.
+            </p>
+            <p>
+                In our FleetGuard v0.9 validation on 61 live physical sensor channels from a real 257 kW turbocharged marine diesel testbed (<em>Matsui MU323DGSC</em>, Zenodo open fault benchmark), naive static comparison produced false offsets from day-to-day inlet water and room temperature shifts. Once we enabled <strong>Steady-State Boundary-Compensated Auto-Tare</strong>—calibrating local baseline curves against RPM, load, and inlet temperatures—detection accuracy jumped to <strong>0.973 ROC-AUC at 40% load</strong> and <strong>0.997 ROC-AUC at 60% load</strong>.
+            </p>
+            <p>
+                Without a single manual hint about where the fault was located, the engine independently ranked the exact failing heat-exchanger channels at the top: Charge Air Intercooler Heat Loss (<strong>+7.57&sigma;</strong>), Intercooler Air Outlet Temperature (<strong>+7.21&sigma;</strong>), and Cooling Water Outlet Temperature (<strong>+6.30&sigma;</strong>).
+            </p>
+
+            <h2>3. Turning Sensor Physics into Daily Cash Decisions</h2>
+            <p>
+                The value of continuous physics cross-checking is not generating more charts for shore engineers—it is converting invisible degradation into clear operational timing: knowing the exact week when underwater hull polishing, air-cooler chemical washing, or autopilot PID re-tuning pays back its cost in days rather than months.
+            </p>
+
+            <div class="article-cta">
+                <div>
+                    <strong style="color:#ffffff; display:block; margin-bottom:4px;">Test Your Own Numbers Today</strong>
+                    <span style="color:var(--text-muted); font-size:0.88rem;">Try our free 24/7 pocket EcoPulse &amp; AER Telegram bot or run a 48h Digital X-Ray on your vessel logs.</span>
+                </div>
+                <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                    <a href="https://t.me/ChiefEng_EcoPulse_Pocket_Bot" target="_blank" class="btn">Try Telegram Bot</a>
+                    <a href="index.html?tab=fleetguard" class="btn">Explore FleetGuard v0.9</a>
+                </div>
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Fleet Experts Solutions | fleetexperts.solutions | +995 511 727 420 | andrei@fleetexperts.solutions</p>
+        </div>
+    </footer>
+</body>
+</html>
